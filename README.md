@@ -3,42 +3,14 @@
 
 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/upiynar/)
 📫 Discord: uruskan.
-📫 E-Mail: auruskan@outlook.com
+📫 E-Mail: auruskan@icloud.com
 
 ---
 
-# 👋 Hey, I'm Yusuf Umut Piynar (a.k.a. Alka Uruskan)
+# Yusuf Umut Piynar (Uruskan)
 
-> Systems Administrator | Full Stack Developer | Cybersecurity Enthusiast | Tech Entrepreneur
+Bilgisayar işleri yavv / Tech stuff 
 
-Passionate about crafting secure, scalable, and innovative tech solutions. I combine deep expertise in full-stack development, cybersecurity, cloud architecture, and system administration to build robust applications and resilient digital infrastructures.
-
----
-
-
----
-
-## 🛠️ Tech Stack
-
-### 🌐 Frontend
-
-`Next.js` | `React` | `Vue.js` | `Angular` | `Svelte` | `Redux` | `Tailwind CSS` | `GraphQL` | `Apollo Client` | `TypeScript` | `Jest` | `Cypress`
-
-### 🚀 Backend
-
-`Node.js` | `Express` | `Python` | `Rust` | `Go` | `Java` | `Spring Boot` | `Laravel` | `Django` | `FastAPI` | `GraphQL` | `Apollo Server` | `Firebase`
-
-### 🗃️ Databases
-
-`MySQL` | `PostgreSQL` | `MongoDB` | `Redis` | `Firebase` | `Cassandra` | `DynamoDB`
-
-### ☁️ DevOps & Cloud
-
-`Docker` | `Kubernetes` | `Terraform` | `Ansible` | `AWS` | `Azure` | `GCP` | `CI/CD Pipelines (GitHub Actions, Jenkins)` | `Prometheus` | `Grafana`
-
----
-
-🚀 **Always learning, always building, always protecting. Let's innovate!**
 
 ---
 
