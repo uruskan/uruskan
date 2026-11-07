@@ -6,7 +6,7 @@
 
 ---
 
-# Yusuf Umut Piynar (Uruskan)
+# Joseph Piynar (Uruskan)
 
 Bilgisayar işleri yavv / Tech stuff 
 
