@@ -19,8 +19,9 @@ jobs:
           filename: metrics1.svg
           user: uruskan
           base: header, activity, repositories, metadata
-          repositories: 50
-          repositories_batch: 50
+          repositories: 25
+          repositories_batch: 25
+          repositories_forks: no
           config_timezone: Europe/Istanbul
           config_twemoji: yes
           use_prebuilt_image: yes
