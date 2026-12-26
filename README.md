@@ -3,6 +3,7 @@
 Bilgisayar işleri yavv / Tech stuff
 
 📫 How to reach me:
+
 📫 E-Mail: auruskan@icloud.com
 
 *https://uruskan.itch.io/planet
