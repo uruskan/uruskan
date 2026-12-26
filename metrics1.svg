@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            4795 Commits
+                            4807 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -138,7 +138,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    9.57m added, 4.47m removed
+                                    9.78m added, 4.50m removed
                                 </div>
                             </section>
                             <section>
@@ -186,14 +186,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="117.56177201314496" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="117.56177201314496" y="0" width="107.0131984732335" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="224.57497048637845" y="0" width="64.0189533514037" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="288.5939238377822" y="0" width="46.000288888734794" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="334.59421272651696" y="0" width="40.15170034178625" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="374.74591306830325" y="0" width="35.252195547842554" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="409.99810861614577" y="0" width="27.621055173954066" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="437.61916379009983" y="0" width="22.38083620990017" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="117.13709286483092" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="117.13709286483092" y="0" width="107.0763409806934" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="224.21343384552435" y="0" width="64.84043750951417" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="289.0538713550385" y="0" width="45.8341178352287" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="334.8879891902672" y="0" width="40.006656679952" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="374.8946458702192" y="0" width="35.11822438022656" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="410.01287025044576" y="0" width="27.687141882592574" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="437.70001213303834" y="0" width="22.299987866961672" height="8" fill="#A97BFF"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -259,8 +259,8 @@
                         <span class="name">@uruskan/EliteNexus</span>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="16" height="16" class="gauge">
                             <circle class="gauge-base" r="12.5" cx="15" cy="15"/>
-                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="270.32268041237114 329"/>
-                            <text x="15" y="15" dominant-baseline="central">797</text>
+                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="269.94871794871796 329"/>
+                            <text x="15" y="15" dominant-baseline="central">800</text>
                         </svg>
                         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
@@ -278,7 +278,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 26 Dec 2026, 20:34:57 (timezone Europe/Istanbul) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 27 Dec 2026, 00:37:38 (timezone Europe/Istanbul) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
